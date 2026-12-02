@@ -5,7 +5,7 @@ Regenerate every figure, table and number of the paper. Run from the repository 
     python reproduce_all.py --skip-model    # only the data processing (about 1 minute)
 
 Outputs go to figures/. The notebooks are executed in place, so their saved outputs are refreshed.
-See docs/reproduction.md for which output belongs to which paper item.
+The README says which script or notebook makes which part of the paper.
 """
 import argparse
 import os
@@ -112,7 +112,7 @@ def main():
         if not ok:
             print("Stopped. The log of a script is in figures/logs/.")
             sys.exit(1)
-    print(f"Done in {time.time() - t_all:.0f} s. Outputs in figures/; see docs/reproduction.md.")
+    print(f"Done in {time.time() - t_all:.0f} s. Outputs in figures/.")
 
 
 if __name__ == "__main__":

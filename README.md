@@ -8,8 +8,8 @@ Fizzy's pendulum inside two nested rings (a gimbal): the outer ring yaws, the in
 about its motor axle. The motion was measured with OptiTrack motion capture and the IMU on the pendulum, and
 compared with a multibody model derived with Kane's method (SymPy).
 
-Every figure, table and number in the results of the paper can be regenerated from this repository; see
-[`docs/reproduction.md`](docs/reproduction.md) for the full list with the paper values next to the reproduced values.
+Every figure, table and number in the results of the paper can be regenerated from this repository with
+`reproduce_all.py`; the list below says which script or notebook makes which part of the paper.
 
 ## Contents
 
@@ -36,7 +36,6 @@ processing/
 cad/                            CAD model of the full test setup: Full_assembly.f3z (Fusion), .step, .stl
 figures/                        all outputs (figures as .pdf/.png, tables as .csv)
 data/                           measurement data (see below)
-docs/reproduction.md            paper item -> script -> output -> value in paper -> value reproduced
 reproduce_all.py                regenerates everything
 ```
 
