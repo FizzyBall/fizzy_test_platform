@@ -1,0 +1,42 @@
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\frequency_analysis.py:290: UserWarning: Glyph 8308 (\N{SUPERSCRIPT FOUR}) missing from font(s) STIXGeneral.
+  fig.tight_layout()
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\frequency_analysis.py:290: UserWarning: Glyph 8308 (\N{SUPERSCRIPT FOUR}) missing from font(s) STIXGeneral.
+  fig.tight_layout()
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\frequency_analysis.py:290: UserWarning: Glyph 8308 (\N{SUPERSCRIPT FOUR}) missing from font(s) STIXGeneral.
+  fig.tight_layout()
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\frequency_analysis.py:290: UserWarning: Glyph 8308 (\N{SUPERSCRIPT FOUR}) missing from font(s) STIXGeneral.
+  fig.tight_layout()
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\frequency_analysis.py:290: UserWarning: Glyph 8308 (\N{SUPERSCRIPT FOUR}) missing from font(s) STIXGeneral.
+  fig.tight_layout()
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\frequency_analysis.py:290: UserWarning: Glyph 8308 (\N{SUPERSCRIPT FOUR}) missing from font(s) STIXGeneral.
+  fig.tight_layout()
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\frequency_analysis.py:290: UserWarning: Glyph 8308 (\N{SUPERSCRIPT FOUR}) missing from font(s) STIXGeneral.
+  fig.tight_layout()
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\frequency_analysis.py:290: UserWarning: Glyph 8308 (\N{SUPERSCRIPT FOUR}) missing from font(s) STIXGeneral.
+  fig.tight_layout()
+Take 2026-10-27 02.27.54 PM.csv: 1 missing frames in 1 gap(s), longest 1 frames
+
+Pendulum position xyz, 10-None s, fs = 120 Hz
+take                                       peak    f95    f99  f_snr f_winter   [Hz]
+balanced/swing150/2026-10-27 11.41.19 AM   0.25   1.13   1.88   19.1     14.0
+balanced/swing150/2026-10-27 11.42.00 AM   0.25   1.13   1.88   16.1     12.0
+balanced/swing150/2026-10-27 11.42.41 AM   0.32   0.97   1.61   20.8     12.5
+balanced/rotate180/2026-10-27 11.38.30 A   0.25   1.13   1.88   16.3     12.5
+balanced/rotate180/2026-10-27 11.39.22 A   0.13   1.00   1.75   16.9     12.5
+balanced/rotate180/2026-10-27 11.40.14 A   0.25   1.00   1.75   18.5     12.0
+unbalanced/swing150/2026-10-27 02.27.13    0.25   1.13   1.88   12.9     12.0
+unbalanced/swing150/2026-10-27 02.27.54    0.25   1.13   1.75   19.6     12.5
+unbalanced/swing150/2026-10-27 02.28.34    0.25   1.13   1.88   17.0     12.0
+balanced/smallsine_slow/2026-10-27 11.46   0.38   1.25   2.00   17.3     12.0
+balanced/smallsine_slow/2026-10-27 11.47   0.38   1.25   1.88   18.8     12.5
+balanced/smallsine_slow/2026-10-27 11.48   0.38   1.25   1.88   17.0     12.5
+unbalanced/small_sine_slow/2026-10-27 02   1.25   1.63   2.50   20.9     12.5
+unbalanced/small_sine_slow/2026-10-27 02   0.38   1.50   2.13   15.8     12.0
+unbalanced/small_sine_slow/2026-10-27 02   0.38   1.63   2.38   19.4     13.0
+AVERAGE                                    0.38   1.38   2.13   14.9     12.5
+99.9 % of the power below 3.13 Hz; noise RMS (Winter) = 0.0607 mm
+
+15 runs: 99 % of the power below 2.1 Hz, 99.9 % below 3.1 Hz (lower limit); PSD above 10x the noise floor up to 14.9 Hz (upper limit). Saved C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\figures\psd_cutoff.pdf
+per input, position: lower 3.0-3.9 Hz, upper 14.8-16.3 Hz
+up-down test (5 runs): 99.9 % below 6.5 Hz, upper limit 12.4 Hz
+per input, angle phi: lower 1.5-3.4 Hz, upper 13.0-19.1 Hz

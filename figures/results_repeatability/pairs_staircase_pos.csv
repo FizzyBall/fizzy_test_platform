@@ -1,0 +1,7 @@
+config,pair,r_theta,r_psi
+balanced,1-2,-0.2776,0.9461
+balanced,1-3,-0.2195,-0.8384
+balanced,2-3,0.7675,-0.6556
+unbalanced,1-2,0.09331,0.26
+unbalanced,1-3,-0.4893,0.2237
+unbalanced,2-3,0.3063,0.2096

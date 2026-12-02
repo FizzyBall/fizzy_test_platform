@@ -1,0 +1,13 @@
+test,config,spread_theta_mean,spread_theta_max,spread_psi_mean,spread_psi_max,max_abs_psi_mean,t_div_overall,n_positive,n_negative,n_runs,window_end_s
+ce_pos,-,784,1634,23.91,50.91,61.84,4.267,4,1,5,29.99
+ce_neg,-,1494,2785,18.97,36.52,58.92,3.583,0,5,5,29.99
+sine_large,-,1115,2311,21.06,40.03,75.54,2.342,3,2,5,29.99
+up_down,-,981.4,2016,19.74,40.28,55.88,2.992,4,1,5,29.99
+sine_small,balanced,1.863,6.154,1.033,2.439,2.09,,,,3,12.49
+sine_small,unbalanced,16.76,43.11,4.736,8.894,9.953,,,,3,12.49
+staircase_pos,balanced,22.29,110.7,29.27,64.08,61.01,,,,3,19.99
+staircase_pos,unbalanced,201.5,500,12.16,30.35,32.22,,,,3,19.99
+staircase_neg,balanced,26.22,99.96,10.54,24.07,26.01,,,,3,19.99
+staircase_neg,unbalanced,473.5,883.5,16.64,28.3,31.13,,,,3,19.99
+push_pos,balanced,0.04099,0.1062,0.1273,0.1619,0.2157,,,,3,14.99
+push_neg,balanced,0.03175,0.1669,0.01088,0.1363,0.2584,,,,3,14.99

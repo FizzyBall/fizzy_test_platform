@@ -1,0 +1,19 @@
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\plot_sine_compare.py:256: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Take 2026-10-09 10.48.24 AM.csv: 1 missing frames in 1 gap(s), longest 1 frames
+
+Fitted axes (in the parent rigid-body frame):
+  09_10/Sinusoid/A_1_f1_30cycles           pitch [+0.278 +0.003 +0.961]
+  27_10/balanced/smallsine_slow            pitch [+0.217 -0.027 +0.976]
+Using the axes of 09_10/Sinusoid/A_1_f1_30cycles for all panels. Angle to own fit:
+  09_10/Sinusoid/A_1_f1_30cycles           pitch   0.0 deg
+  27_10/balanced/smallsine_slow            pitch   4.0 deg
+
+Take 2026-10-09 10.46.21 AM.csv: t = 0 at 12.57 s, pitch range -803.2 .. 2249.6 deg
+Take 2026-10-09 10.47.24 AM.csv: t = 0 at 10.52 s, pitch range -166.3 .. 1201.9 deg
+Take 2026-10-09 10.48.24 AM.csv: t = 0 at 12.04 s, pitch range -2932.7 .. 63.1 deg
+Take 2026-10-27 11.46.19 AM.csv: t = 0 at 20.40 s, pitch range -6.8 .. 7.6 deg
+Take 2026-10-27 11.47.12 AM.csv: t = 0 at 13.07 s, pitch range -5.0 .. 6.9 deg
+Take 2026-10-27 11.48.05 AM.csv: t = 0 at 12.93 s, pitch range -5.5 .. 7.2 deg
+
+Saved C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\figures\sine_compare_pitch.pdf and .png

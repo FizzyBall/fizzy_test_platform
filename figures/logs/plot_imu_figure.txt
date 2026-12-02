@@ -1,0 +1,7 @@
+C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\processing\plot_imu_figure.py:64: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Sync: motion starts at IMU 5.06 s / OptiTrack 10.87 s; offset 5.810 s (match 1.00)
+Mount: IMU axes -> body axes, euler xyz = [-54.8 -80.  -33.7] deg; fit error 58 deg/s rms
+Outside the fit window, while moving: correlation x,y,z [0.989 0.986 0.978], RMSE x,y,z [55.6 59.4 67.1] deg/s
+Saved C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\figures\imu_vs_optitrack.pdf and .png
+For the caption - correlation outside the fit window (whole run), x/y/z: 0.989 / 0.986 / 0.978

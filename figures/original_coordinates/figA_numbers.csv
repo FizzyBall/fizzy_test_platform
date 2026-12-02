@@ -1,0 +1,9 @@
+take,angle,p-p meas.,p-p sim.,end meas.,end sim.,RMSE
+"swing, bal.",yaw,0.32,0.13,-0.03,0.04,0.07
+"swing, bal.",pitch,2.46,2.13,-0.08,-0.78,1.01
+"swing, unbal.",yaw,1.0,0.27,-0.3,0.1,0.35
+"swing, unbal.",pitch,10.42,11.77,3.43,3.64,0.5
+"smallsine, bal.",yaw,0.96,0.43,0.12,0.21,0.23
+"smallsine, bal.",pitch,11.93,2.33,2.88,-2.18,3.36
+"smallsine, unbal.",yaw,9.98,5.99,4.28,0.99,2.37
+"smallsine, unbal.",pitch,81.68,83.41,15.46,24.33,3.52

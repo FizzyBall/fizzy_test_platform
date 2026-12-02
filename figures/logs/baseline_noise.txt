@@ -1,0 +1,104 @@
+movement   session    take         pitch base pitch 8 s   yaw base   yaw 8 s  check
+swing      balanced   11.41.19 AM       0.009     0.307      0.005     0.045  ok
+q3: 5 glitch frames (swing > 5.0 deg) interpolated
+q3: 5 glitch frames (swing > 5.0 deg) interpolated
+swing      balanced   11.42.00 AM       0.005     0.303      0.002     0.032  ok
+swing      balanced   11.42.41 AM       0.011     0.407      0.016     0.063  ok
+swing      balanced   11.38.30 AM       0.005     0.258      0.002     0.039  ok
+swing      balanced   11.39.22 AM       0.003     0.308      0.001     0.036  ok
+swing      balanced   11.40.14 AM       0.006     0.326      0.001     0.034  ok
+sinusoid   balanced   11.46.19 AM       0.003     3.034      0.002     1.027  ok
+sinusoid   balanced   11.47.12 AM       0.007     2.358      0.005     0.203  ok
+sinusoid   balanced   11.48.05 AM       0.003     2.937      0.001     0.204  ok
+sinusoid   balanced   11.49.06 AM       0.021     0.454      0.009     0.126  ok
+sinusoid   balanced   11.50.22 AM       0.003       nan      0.001       nan  FAIL: q3 at rest -2.1 deg
+sinusoid   balanced   11.51.01 AM       0.010     0.458      0.003     0.171  ok
+q3: 21 glitch frames (swing > 5.0 deg) interpolated
+q3: 21 glitch frames (swing > 5.0 deg) interpolated
+staircase  balanced   11.10.44 AM       0.001     2.125      0.001     1.995  ok
+q3: 30 glitch frames (swing > 5.0 deg) interpolated
+q3: 30 glitch frames (swing > 5.0 deg) interpolated
+staircase  balanced   11.12.14 AM       0.021     1.679      0.011     0.252  ok
+q3: 13 glitch frames (swing > 5.0 deg) interpolated
+q3: 13 glitch frames (swing > 5.0 deg) interpolated
+staircase  balanced   11.13.23 AM       0.014     2.115      0.005     0.816  ok
+q3: 20 glitch frames (swing > 5.0 deg) interpolated
+q3: 20 glitch frames (swing > 5.0 deg) interpolated
+staircase  balanced   11.14.43 AM       0.015     1.017      0.004     0.170  ok
+staircase  balanced   11.15.50 AM       0.010     0.952      0.007     0.127  ok
+q3: 4 glitch frames (swing > 5.0 deg) interpolated
+q3: 4 glitch frames (swing > 5.0 deg) interpolated
+staircase  balanced   11.17.05 AM       0.003     0.227      0.001     0.048  ok
+swing      unbalanced 02.27.13 PM       0.066     1.139      0.003     0.101  ok
+Take 2026-10-27 02.27.54 PM.csv: 1 missing frames in 1 gap(s), longest 1 frames
+Take 2026-10-27 02.27.54 PM.csv: 1 missing frames in 1 gap(s), longest 1 frames
+swing      unbalanced 02.27.54 PM       0.018     1.585      0.007     0.155  ok
+swing      unbalanced 02.28.34 PM       0.007     1.424      0.002     0.219  ok
+q3: 12 glitch frames (swing > 5.0 deg) interpolated
+q3: 12 glitch frames (swing > 5.0 deg) interpolated
+sinusoid   unbalanced 02.17.21 PM       0.009    25.216      0.003     3.941  ok
+sinusoid   unbalanced 02.18.15 PM       0.001    21.958      0.001     4.308  ok
+sinusoid   unbalanced 02.19.10 PM       0.011    31.069      0.004     2.731  ok
+sinusoid   unbalanced 02.20.58 PM       0.006     0.501      0.008     0.028  ok
+sinusoid   unbalanced 02.21.40 PM       0.047     0.483      0.039     0.045  ok
+sinusoid   unbalanced 02.22.32 PM       0.024     0.493      0.011     0.070  ok
+q3: 24 glitch frames (swing > 5.0 deg) interpolated
+q3: 24 glitch frames (swing > 5.0 deg) interpolated
+staircase  unbalanced 02.09.01 PM       0.017    21.423      0.005     2.838  ok
+q3: 14 glitch frames (swing > 5.0 deg) interpolated
+q3: 14 glitch frames (swing > 5.0 deg) interpolated
+staircase  unbalanced 02.10.08 PM       0.015    21.302      0.003     2.104  ok
+q3: 5 glitch frames (swing > 5.0 deg) interpolated
+q3: 5 glitch frames (swing > 5.0 deg) interpolated
+staircase  unbalanced 02.11.07 PM       0.016    22.452      0.004     2.630  ok
+q3: 19 glitch frames (swing > 5.0 deg) interpolated
+q3: 19 glitch frames (swing > 5.0 deg) interpolated
+staircase  unbalanced 02.12.30 PM       0.013     4.808      0.005     0.636  ok
+q3: 12 glitch frames (swing > 5.0 deg) interpolated
+q3: 12 glitch frames (swing > 5.0 deg) interpolated
+staircase  unbalanced 02.13.54 PM       0.006     0.340      0.008     0.031  ok
+q3: 11 glitch frames (swing > 5.0 deg) interpolated
+q3: 11 glitch frames (swing > 5.0 deg) interpolated
+staircase  unbalanced 02.14.56 PM       0.007     4.966      0.004     0.283  ok
+
+Saved C:\Users\gewoo\OneDrive - Delft University of Technology\Thesis\Final Test Setup\Repository_new\figures\baseline_noise.csv
+
+=== pitch (q2), 10 Hz low-pass, runs that pass take_check ===
+Baseline std (rest, 5 s):
+  a) all balanced runs             n = 17   median 0.007 deg   range 0.001 - 0.021 deg
+  b) balanced single-swing runs    n =  6   median 0.005 deg   range 0.003 - 0.011 deg
+  c) all unbalanced runs           n = 15   median 0.013 deg   range 0.001 - 0.066 deg
+Std over 8 s from the start of actuation (motion):
+  a) all balanced runs             n = 17   median 0.458 deg   range 0.227 - 3.034 deg
+  b) balanced single-swing runs    n =  6   median 0.308 deg   range 0.258 - 0.407 deg
+  c) all unbalanced runs           n = 15   median 4.808 deg   range 0.340 - 31.069 deg
+
+=== yaw (q1), 10 Hz low-pass, runs that pass take_check ===
+Baseline std (rest, 5 s):
+  a) all balanced runs             n = 17   median 0.003 deg   range 0.001 - 0.016 deg
+  b) balanced single-swing runs    n =  6   median 0.002 deg   range 0.001 - 0.016 deg
+  c) all unbalanced runs           n = 15   median 0.004 deg   range 0.001 - 0.039 deg
+Std over 8 s from the start of actuation (motion):
+  a) all balanced runs             n = 17   median 0.127 deg   range 0.032 - 1.995 deg
+  b) balanced single-swing runs    n =  6   median 0.038 deg   range 0.032 - 0.063 deg
+  c) all unbalanced runs           n = 15   median 0.283 deg   range 0.028 - 4.308 deg
+
+=== Balanced single swing, pitch: RMSE sim vs measurement (from figA_correlations.csv) vs rest noise ===
+  take             RMSE  base std  RMSE/base  8 s std
+  11.41.19 AM     0.978    0.0086      113.6    0.307
+  11.42.00 AM     0.907    0.0046      197.5    0.303
+  11.42.41 AM     1.134    0.0114       99.3    0.407
+  11.38.30 AM     1.126    0.0049      229.4    0.258
+  11.39.22 AM     0.990    0.0027      363.5    0.308
+  11.40.14 AM     1.133    0.0058      194.1    0.326
+  RMSE                             n =  6   median 1.058 deg   range 0.907 - 1.134 deg
+
+=== Balanced single swing, yaw: RMSE sim vs measurement (from figA_correlations.csv) vs rest noise ===
+  take             RMSE  base std  RMSE/base  8 s std
+  11.41.19 AM     0.132    0.0047       27.8    0.045
+  11.42.00 AM     0.068    0.0022       31.5    0.032
+  11.42.41 AM     0.160    0.0162        9.8    0.063
+  11.38.30 AM     0.108    0.0022       50.3    0.039
+  11.39.22 AM     0.092    0.0014       66.6    0.036
+  11.40.14 AM     0.034    0.0014       25.0    0.034
+  RMSE                             n =  6   median 0.100 deg   range 0.034 - 0.160 deg

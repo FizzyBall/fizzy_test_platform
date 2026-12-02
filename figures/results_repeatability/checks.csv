@@ -1,0 +1,14 @@
+what,text,data,status
+large sine: theta passes 90 deg [s],2.2,2.15-2.19 (mean 2.17),ok
+"large sine: divergence per pair [s], all 10 pairs of 5 runs",2.4 / 3.2 / 11.2,1.4 / 1.4 / 1.4 / 1.4 / 2.0 / 2.3 / 2.3 / 2.5 / 2.5 / 3.8  (overall 2.3),MISMATCH
+"large sine: divergence per pair [s], runs 1-3 (figure)",2.4 / 3.2 / 11.2,1.4 / 1.4 / 2.5,MISMATCH
+"large sine: (same values) vs first pass of 180 deg, runs 1-3",2.4 / 3.2 / 11.2,"2.4 / 3.2 / 11.2  -> the text values are 180-deg passing times, not divergence",ok
+large sine: total revolutions (first 30 s),28-34,27.8-33.8,ok
+large sine: net rotation [rev],-8.1 to +6.6,-8.1 to +6.6,ok
+"large sine: max |psi| [deg], all 5 runs",77,100.6,MISMATCH
+"large sine: max |psi| [deg], runs 1-3 (figure)",77,77.0,ok
+small sine (balanced): max pitch [deg],6.9-7.6 (mean 7.2),6.9-7.4 (mean 7.1),MISMATCH
+small sine (balanced): mean spread theta [deg],2.5,1.86,MISMATCH
+small sine (balanced): best theta correlation,0.94,0.94 (pairs 1-2: 0.13 / 1-3: -0.09 / 2-3: 0.94),ok
+small sine (balanced): psi correlations,0.63 / -0.05 / -0.39,1-2: 0.01 / 1-3: -0.37 / 2-3: 0.60,MISMATCH
+push: reaches +-120 deg,+-120,"theta peaks -0.6..+0.8, phi peaks -80.1..+74.1 deg (6 runs, balanced only)",MISMATCH

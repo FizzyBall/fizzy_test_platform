@@ -1,0 +1,4 @@
+config,run,onset_rec_s,max_abs_psi,onset_after_command_s,theta_peak,theta_t_peak,theta_final,theta_overshoot_deg,theta_overshoot_pct,theta_settling_s,theta_reached_120,phi_peak,phi_t_peak,phi_final,phi_overshoot_deg,phi_overshoot_pct,phi_settling_s,phi_reached_120
+balanced,2026-10-27 11.35.06 AM,36.45,0.2661,0.07319,0.7995,0.4833,0.1486,0.6509,,0,False,72.96,0.325,29.48,43.48,147.5,1.2,False
+balanced,2026-10-27 11.36.04 AM,16.14,0.2622,0.07499,0.749,0.5,0.0991,0.6499,,0,False,72.71,0.3167,28.72,43.99,153.2,1.117,False
+balanced,2026-10-27 11.36.59 AM,12.78,0.2468,0.08154,0.678,0.475,0.1379,0.54,,0,False,74.09,0.3167,29.11,44.98,154.5,1.15,False
