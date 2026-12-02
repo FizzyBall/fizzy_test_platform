@@ -1,0 +1,9 @@
+# Versions used to produce the results in the paper (Python 3.14.1)
+numpy==2.4.4
+scipy==1.18.0
+sympy==1.14.0
+pandas==3.0.2
+matplotlib==3.10.8
+# to run the notebooks (Jupyter / VS Code) and reproduce_all.py
+ipykernel==7.2.0
+jupyter_client==8.8.0
