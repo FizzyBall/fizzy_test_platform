@@ -24,8 +24,11 @@ Two cutoff suggestions come out:
 Pick something around these, and check it on the time plots (kinematics.py __main__ / plot_amag_picker.py).
 """
 import json
-import tkinter as tk
-from tkinter import ttk, filedialog
+try:
+    import tkinter as tk
+    from tkinter import ttk, filedialog
+except ImportError:   # no tkinter: the analysis functions still work, only the interactive window does not
+    tk = ttk = filedialog = None
 from pathlib import Path
 import numpy as np
 from scipy.signal import welch, butter, filtfilt

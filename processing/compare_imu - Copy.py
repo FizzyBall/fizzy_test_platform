@@ -32,14 +32,17 @@ What happens with the IMU (only when an IMU file is chosen)
 """
 import json
 import re
-import tkinter as tk
-from tkinter import ttk
+try:
+    import tkinter as tk
+    from tkinter import ttk
+    from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
+except ImportError:   # no tkinter: the analysis functions still work, only the interactive window does not
+    tk = ttk = FigureCanvasTkAgg = NavigationToolbar2Tk = None
 from datetime import datetime, timedelta
 from pathlib import Path
 import numpy as np
 import pandas as pd
 from matplotlib.figure import Figure
-from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
 from scipy.spatial.transform import Rotation as R
 from scipy.signal import correlate, correlation_lags
 from optitrack_io import load_take
